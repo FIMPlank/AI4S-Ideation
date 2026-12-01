@@ -29,14 +29,14 @@ webChanges:
   - "Modus-Namen und Reihenfolge wie auf den Karten: Broschüre 'Inspirations-Modus' → 'Inspirations-Modus 2', 'Ideation-Modus' → 'Inspirations-Modus 1'."
   - "Materialliste mit den Kartentypen der Karten: Anleitungs-, Archetyp-, Technologie-, Organisations-, Aktivierungsfragen- und Fallbeispielkarten (statt 'Titelkarten, Beschreibungs- & Nachhaltigkeitskarten, Technikkarten …')."
   - "Verweis 's. 5. Spielmodi' → 's. Spielmodi' (keine nummerierten Abschnitte)."
-  - "Sprache: Satzbau 'dass man Methode hat …', 'erhalten Teams' → 'erhalten Teams', 'übersetzen … und ermöglicht' → 'ermöglichen', 'Plank et al. (2026) welche … nutzt' → ', das … nutzt', 'das Technische „Wie“' → 'das technische „Wie“'."
+  - "Sprache: Satzbau 'dass man Methode hat …', 'erhält Teams' → 'erhalten Teams', 'übersetzen … und ermöglicht' → 'ermöglichen', 'Plank et al. (2026) welche … nutzt' → ', das … nutzt', 'das Technische „Wie“' → 'das technische „Wie“'."
 ---
 
 # Einleitung {#einleitung}
 
 ## Motivation: Warum Ideation Cards? {#motivation}
 
-Die Notwendigkeit von Ideation Cards in Workshops ergibt sich aus ihrer Funktion als kognitive und methodische Brücke zwischen komplexer Technologie und strategischer Nachhaltigkeit. Ein zentraler Vorteil ist, dass man eine Methode hat, um in die Themen einzusteigen: Da gerade der Einstieg in Themen wie KI und die Verknüpfung mit Nachhaltigkeit oft abstrakt und hürdenreich wirkt, bieten die Karten einen systematischen Auftakt. Anstatt nur ein weißes Blatt zur Planung zu haben, erhält Teams einen klaren Rahmen, der sofortige Assoziationen und Diskussionen erlaubt.
+Die Notwendigkeit von Ideation Cards in Workshops ergibt sich aus ihrer Funktion als kognitive und methodische Brücke zwischen komplexer Technologie und strategischer Nachhaltigkeit. Ein zentraler Vorteil ist, dass man eine Methode hat, um in die Themen einzusteigen: Da gerade der Einstieg in Themen wie KI und die Verknüpfung mit Nachhaltigkeit oft abstrakt und hürdenreich wirkt, bieten die Karten einen systematischen Auftakt. Anstatt nur ein weißes Blatt zur Planung zu haben, erhalten Teams einen klaren Rahmen, der sofortige Assoziationen und Diskussionen erlaubt.
 
 Darüber hinaus fungieren die Karten als Informationsquelle zur Schließung von Wissenslücken. In interdisziplinären Teams treffen oft unterschiedliche Fachsprachen aufeinander – IT-Experten fokussieren sich auf Algorithmen, während Nachhaltigkeitsmanager regulatorische Anforderungen priorisieren. Ideation Cards übersetzen technisches Fachwissen in verständliche Geschäftsmodelle und ermöglichen so eine Kommunikation auf Augenhöhe. Dieser Prozess wird durch die methodische Aufbereitung und Gamification der Inhalte unterstützt, die zu einer kognitiven Entlastung der Teilnehmenden führt. Da technische und organisatorische Parameter bereits vorstrukturiert vorliegen, können die Beteiligten ihre kognitiven Ressourcen vollständig auf die kreative Kombination der Elemente und „Out-of-the-box“-Denken konzentrieren.
 
